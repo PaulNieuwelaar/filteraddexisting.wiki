@@ -22,3 +22,5 @@ Change the command to use your custom function and library, and then tweak the p
 Publish, and that's it. The rest should just work. I also added a custom notification indicator to show the associate progress, since Web API does the associates asynchronously, if there's a lot of records being associated it can take a while to complete, so the notification makes the user experience a bit nicer.
 
 ![](https://user-images.githubusercontent.com/14048382/39501206-a54d752a-4e0d-11e8-959c-bdf0feff6ea6.png)
+
+Note that there are a few undocumented functions being used in this code, including gridControl.refresh(), Xrm.Utility.getEntitySetName, and some of the options added to Xrm.Utility.lookupObjects.
