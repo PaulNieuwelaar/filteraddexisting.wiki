@@ -1,2 +1,6 @@
-* [Dynamics 365 v9.0+ (supported code)](Dynamics-365-v9.0)
+* [Dynamics 365 v9.0 (supported code)](Dynamics-365-v9.0)
 * [Dynamics CRM 2016 (unsupported code)](Dynamics-CRM-2016)
+* [Dynamics CRM 2015 & 2013 (unsupported code)](https://www.magnetismsolutions.com/blog/paulnieuwelaar/2014/04/21/filter-n-n-add-existing-lookup-dynamics-crm-2013)
+* [Dynamics CRM 2011 UR12 (unsupported code)](https://www.magnetismsolutions.com/blog/paulnieuwelaar/2013/02/04/filter-n-n-add-existing-lookup-dynamics-crm-2011-rollup-12)
+* [Dynamics CRM 2011 (unsupported code)](http://danielcai.blogspot.co.nz/2011/12/filtered-lookup-for-existing-button-of.html)
+* [Dynamics CRM 4.0 (unsupported code)](http://danielcai.blogspot.co.nz/2011/02/mscrm-40-filtered-lookup-for-existing.html)
