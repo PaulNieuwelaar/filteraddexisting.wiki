@@ -1,6 +1,8 @@
 ### Download the code from [source_v9.js](https://github.com/PaulNieuwelaar/filteraddexisting/blob/master/source_v9.js)
 
-The first function is an example of how to use this. In this example it's filtering the contact lookup on a custom N:N between account and contact, which only shows contacts associated to the account via the parent customer. The bottom two functions are generic functions that perform the lookup/associate logic, so they don't need to change. 
+The first function is an example of how to use this. In this example it's filtering the contact lookup on a custom N:N between account and contact, which only shows contacts associated to the account via the parent customer. The bottom two functions are generic functions that perform the lookup/associate logic, so they don't need to change.
+
+**NOTE:** This currently does not work properly in the Unified Interface, due to the Lookup filtering not being applied.
 
 ## How to use it:
 First add the code into a JavaScript web resource. The first function will need to be tweaked based on your filtering requirements. In my example, the selectedEntityTypeName, selectedControl, and firstPrimaryItemId are CRM parameters passed in from the ribbon context. We're checking the relationship matches what we're expecting, then we create the lookup options by specifying the entityTypes, and customFilters (as well as other options defined [here](http://butenko.pro/2017/11/22/microsoft-dynamics-365-v9-0-lookupobjects-closer-look)). 
