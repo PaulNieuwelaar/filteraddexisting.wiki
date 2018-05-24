@@ -25,4 +25,4 @@ Publish, and that's it. The rest should just work. I also added a custom notific
 
 ![](https://user-images.githubusercontent.com/14048382/39501206-a54d752a-4e0d-11e8-959c-bdf0feff6ea6.png)
 
-Note that there are a few undocumented functions being used in this code, including gridControl.refresh(), Xrm.Utility.getEntitySetName, some of the options added to Xrm.Utility.lookupObjects, and defaulting to the out-of-the-box function: XrmCore.Commands.AddFromSubGrid.addExistingFromSubGridAssociated.
+Note that there are a few "undocumented" functions being used in this code, including gridControl.refresh(), selectedControl.getRelationship().name, some of the options added to Xrm.Utility.lookupObjects, and defaulting to the out-of-the-box function: XrmCore.Commands.AddFromSubGrid.addExistingFromSubGridAssociated. These can be removed if needed, as they don't directly affect the core functionality.
